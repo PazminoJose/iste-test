@@ -1,3 +1,9 @@
+import MorosidadForm from "./components/MorosidadForm/MorosidadForm";
+
 export default function MorosidadPage() {
-  return <>page</>;
+  return (
+    <div>
+      <MorosidadForm />
+    </div>
+  );
 }
